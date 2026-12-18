@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The personal portfolio of Vitória Rafaela, marketing enthusiast, music producer, and entrepreneur.">
+<title>Vitória Rafaela | Personal Portfolio</title>
+
+<style>
+:root {
+  --navy: #101d36;
+  --navy-light: #1b2d4c;
+  --gold: #c6a45b;
+  --white: #ffffff;
+  --light: #f5f4f0;
+  --text: #333b49;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  min-height: 570px;
+  background: linear-gradient(120deg, #101d36, #233a5b);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+.hero .welcome {
+  color: var(--gold);
+  letter-spacing: 5px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  margin: 20px 0;
+  line-height: 1.15;
+}
+
+.hero h1 span {
+  color: var(--gold);
+}
+
+.hero p {
+  font-size: 18px;
+  color: #e0e4ec;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  text-decoration: none;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+section {
+  padding: 85px 10%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title small {
+  color: var(--gold);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.section-title h2 {
+  color: var(--navy);
+  font-size: 34px;
+  margin-top: 8px;
+}
+
+.about {
+  background: var(--light);
+}
+
+.about-content {
+  max-width: 850px;
+  margin: auto;
+  text-align: center;
+  font-size: 17px;
+}
+
+.about-content p {
+  margin-bottom: 18px;
+}
+
+.gold {
+  color: #a17d34;
+  font-weight: bold;
+}
+
+.journey {
+  background: white;
+}
+
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e7e4dc;
+  padding: 30px;
+  border-radius: 5px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 15px;
+}
+
+.experience {
+  background: var(--light);
+}
+
+.skills {
+  background: white;
+}
+
+.skills-list {
+  max-width: 850px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.skill {
+  border: 1px solid var(--gold);
+  padding: 10px 22px;
+  color: var(--navy);
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+.quote {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 75px 10%;
+}
+
+.quote p {
+  font-size: 25px;
+  font-style: italic;
+  max-width: 750px;
+  margin: auto;
+}
+
+.quote span {
+  display: block;
+  color: var(--gold);
+  margin-top: 20px;
+}
+
+.contact {
+  text-align: center;
+  background: var(--light);
+}
+
+.contact p {
+  margin: 15px auto 25px;
+  max-width: 600px;
+}
+
+footer {
+  background: var(--navy);
+  color: #d8dce5;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+@media(max-width: 650px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero {
+    min-height: 480px;
+  }
+
+  section {
+    padding: 65px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">VR.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="welcome">Welcome to my personal website</div>
+    <h1>Vitória <span>Rafaela</span></h1>
+    <p>
+      Marketing Enthusiast | Music Producer |
+      Beauty Professional | Future Entrepreneur
+    </p>
+    <a href="#about" class="btn">Discover My Story</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-title">
+    <small>Who I Am</small>
+    <h2>About Me</h2>
+  </div>
+
+  <div class="about-content">
+    <p>
+      Hello! My name is <span class="gold">Vitória Rafaela</span>.
+      I am originally from Brazil and currently building my
+      professional journey in the United States.
+    </p>
+
+    <p>
+      I am a self-taught and creative person who enjoys learning
+      new things, developing ideas, and turning opportunities
+      into projects.
+    </p>
+
+    <p>
+      My interests include marketing, brand strategy, social
+      media, music production, beauty, and entrepreneurship.
+      I believe that creativity and dedication can create
+      meaningful opportunities.
+    </p>
+
+    <p>
+      My goal is to build my own business, develop strong brands,
+      and become an independent entrepreneur.
+    </p>
+  </div>
+</section>
+
+<section class="journey" id="journey">
+  <div class="section-title">
+    <small>My Story</small>
+    <h2>My Journey</h2>
+  </div>
+
+  <div class="journey-grid">
+    <div class="card">
+      <h3>Brazil</h3>
+      <p>
+        My journey began in Brazil, where I developed my
+        professional experience, creativity, and passion
+        for working with people.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>United States</h3>
+      <p>
+        Moving to the United States brought new challenges
+        and opportunities. It encouraged me to grow,
+        adapt, and continue learning.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Education</h3>
+      <p>
+        I am pursuing my education in Business and Marketing
+        to develop my knowledge of management, communication,
+        and entrepreneurship.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="experience" id="experience">
+  <div class="section-title">
+    <small>What I Do</small>
+    <h2>Professional Experience</h2>
+  </div>
+
+  <div class="journey-grid">
+    <div class="card">
+      <h3>Music Production & Marketing</h3>
+      <p>
+        I work with Ney Brasil, helping manage music projects,
+        show production, social media marketing, content
+        creation, and artist promotion.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Restaurant Management</h3>
+      <p>
+        My experience in restaurant management has helped
+        me develop leadership, communication, customer
+        service, and organizational skills.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Nail Design & Beauty</h3>
+      <p>
+        I also work in the beauty field as a nail designer.
+        This experience allows me to express my creativity
+        and develop my own professional identity.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Entrepreneurship</h3>
+      <p>
+        I am interested in combining marketing and beauty
+        services to build my own brand and help businesses
+        grow through creative strategies.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="section-title">
+    <small>My Professional Profile</small>
+    <h2>Skills & Interests</h2>
+  </div>
+
+  <div class="skills-list">
+    <span class="skill">Marketing Strategy</span>
+    <span class="skill">Brand Development</span>
+    <span class="skill">Social Media</span>
+    <span class="skill">Content Creation</span>
+    <span class="skill">Leadership</span>
+    <span class="skill">Music Production</span>
+    <span class="skill">Communication</span>
+    <span class="skill">Entrepreneurship</span>
+    <span class="skill">Creative Thinking</span>
+    <span class="skill">Nail Design</span>
+  </div>
+</section>
+
+<div class="quote">
+  <p>
+    "Every new experience is an opportunity to learn,
+    grow, and create something meaningful."
+  </p>
+  <span>Vitória Rafaela</span>
+</div>
+
+<section class="contact" id="contact">
+  <div class="section-title">
+    <small>Let's Connect</small>
+    <h2>Contact Me</h2>
+  </div>
+
+  <p>
+    I am always interested in new opportunities,
+    creative collaborations, and meaningful connections.
+    Let's create something great together!
+  </p>
+
+  <!-- Replace the example email with your real email -->
+  <a href="mailto:your-email@example.com" class="btn">
+    Get in Touch
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <p>
+    © 2026 <span>Vitória Rafaela</span>.
+    All Rights Reserved.
+  </p>
+  <p>Personal Portfolio | Designed with AI Assistance</p>
+</footer>
+
+</body>
+</html>
